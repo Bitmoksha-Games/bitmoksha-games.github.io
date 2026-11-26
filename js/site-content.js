@@ -36,7 +36,7 @@ window.siteContent = {
     links: [
       { label: "Steam", url: "#" },
       { label: "Instagram", url: "#" },
-      { label: "YouTube", url: "#" }
+      { label: "YouTube", url: "https://www.youtube.com/@bitmokshagames" }
     ],
     partners: [
       { name: "Creative.Labs", role: "Development partner", url: "https://creative-ls.com/" },
